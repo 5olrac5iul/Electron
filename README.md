@@ -1,2 +1,2 @@
-# Electron
-MOFW
+# LeWay-Labs
+LeWayOS
