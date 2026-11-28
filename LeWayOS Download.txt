@@ -5,16 +5,16 @@ https://github.com/copilot/spaces/5olrac5iul/2
 Baixe os arquivos:
 
 -Link 01: https://drive.google.com/drive/folders/1-jGfBPLsBAL3x02N2Up8TlHSMTEi419t?usp=sharing
-LeWayOS-01-Teste01.zip
-&
-LeWayOS-01-Teste01.z01
+LeWayOS-01-Teste02.zip
+LeWayOS-01-Teste02.z01
 
 -Link 02: https://drive.google.com/drive/folders/15QyT4dOckaFXl55bX39Zsoo48cvBUCmB?usp=sharing
-LeWayOS-01-Teste01.z02
+LeWayOS-01-Teste02.z02
+LeWayOS-01-Teste02.z03
 
 -Link 03: https://drive.google.com/drive/folders/1ZqnlN29sF65e4C5QsqslQ4l50DF4Bwt4?usp=sharing
-LeWayOS-01-Teste01.z03
-LeWayOS-01-Teste01.z04
+LeWayOS-01-Teste02.z04
+LeWayOS-01-Teste02.z05
 
 Junte os arquivos em uma pasta e extraia o arquivo .iso 
 Este formato ISO é funcional com o Ventoy e também pode deve ser utilizado com o Ruffus.
